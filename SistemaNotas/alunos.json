@@ -1,0 +1,152 @@
+[
+    {
+        "nome": "Fernanda ",
+        "media": 7,
+        "situacao": "Aprovado"
+    },
+    {
+        "nome": "Rafael",
+        "media": 6.666666666666667,
+        "situacao": "Recupera\u00e7\u00e3o"
+    },
+    {
+        "nome": "Maria",
+        "media": 5.666666666666667,
+        "situacao": "Recupera\u00e7\u00e3o"
+    },
+    {
+        "nome": "Bernardo",
+        "media": 8.666666666666666,
+        "situacao": "Aprovado"
+    },
+    {
+        "nome": "Nicolas",
+        "media": 7,
+        "situacao": "Aprovado"
+    },
+    {
+        "nome": "Alberto",
+        "media": 3,
+        "situacao": "Reprovado"
+    },
+    {
+        "nome": "Julia",
+        "media": 5,
+        "situacao": "Recupera\u00e7\u00e3o"
+    },
+    {
+        "nome": "Elisa",
+        "media": 7,
+        "situacao": "Aprovado"
+    },
+    {
+        "nome": "Lidya",
+        "media": 6.666666666666667,
+        "situacao": "Recupera\u00e7\u00e3o"
+    },
+    {
+        "nome": "Anderson ",
+        "media": 4,
+        "situacao": "Reprovado"
+    },
+    {
+        "nome": "Liam",
+        "media": 8,
+        "situacao": "Aprovado"
+    },
+    {
+        "nome": "Arthur",
+        "media": 3.3333333333333335,
+        "situacao": "Reprovado"
+    },
+    {
+        "nome": "Gabriel",
+        "media": 6.333333333333333,
+        "situacao": "Recupera\u00e7\u00e3o"
+    },
+    {
+        "nome": "Rebeca ",
+        "media": 6.666666666666667,
+        "situacao": "Recupera\u00e7\u00e3o"
+    },
+    {
+        "nome": "Nicoly",
+        "media": 10,
+        "situacao": "Aprovado"
+    },
+    {
+        "nome": "Allison",
+        "media": 6.666666666666667,
+        "situacao": "Recupera\u00e7\u00e3o"
+    },
+    {
+        "nome": "Mateus",
+        "media": 7,
+        "situacao": "Aprovado"
+    },
+    {
+        "nome": "Sara",
+        "media": 10,
+        "situacao": "Aprovado"
+    },
+    {
+        "nome": "Benicio",
+        "media": 6.666666666666667,
+        "situacao": "Recupera\u00e7\u00e3o"
+    },
+    {
+        "nome": "Aime",
+        "media": 9.333333333333334,
+        "situacao": "Aprovado"
+    },
+    {
+        "nome": "Beni",
+        "media": 7,
+        "situacao": "Aprovado"
+    },
+    {
+        "nome": "Camily",
+        "media": 4,
+        "situacao": "Reprovado"
+    },
+    {
+        "nome": "Livia",
+        "media": 5,
+        "situacao": "Recupera\u00e7\u00e3o"
+    },
+    {
+        "nome": "Maite",
+        "media": 8.333333333333334,
+        "situacao": "Aprovado"
+    },
+    {
+        "nome": "Carlos",
+        "media": 8,
+        "situacao": "Aprovado"
+    },
+    {
+        "nome": "Stefany ",
+        "media": 9.333333333333334,
+        "situacao": "Aprovado"
+    },
+    {
+        "nome": "Davi",
+        "media": 6.666666666666667,
+        "situacao": "Recupera\u00e7\u00e3o"
+    },
+    {
+        "nome": "Daniela",
+        "media": 5,
+        "situacao": "Recupera\u00e7\u00e3o"
+    },
+    {
+        "nome": "Larissa",
+        "media": 7.333333333333333,
+        "situacao": "Aprovado"
+    },
+    {
+        "nome": "Cecilia ",
+        "media": 9,
+        "situacao": "Aprovado"
+    }
+]
