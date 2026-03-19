@@ -18,7 +18,7 @@ while (true) {
 }
     $json = json_encode($usuarios, JSON_PRETTY_PRINT);
     file_put_contents("usuarios.json", $json);
-
+    
     count($usuarios);
 
     echo $json . PHP_EOL;
